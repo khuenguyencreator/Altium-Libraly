@@ -176,7 +176,7 @@ GenerateClassCluster=0
 DocumentUniqueId=DYDGQHDQ
 
 [Document9]
-DocumentPath=Jump.PcbLib
+DocumentPath=PinHeader.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -193,7 +193,7 @@ GenerateClassCluster=0
 DocumentUniqueId=AOBTXKOD
 
 [Document10]
-DocumentPath=Jump.SchLib
+DocumentPath=PinHeader.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -210,7 +210,7 @@ GenerateClassCluster=0
 DocumentUniqueId=YOXGMYSB
 
 [Document11]
-DocumentPath=Led.PcbLib
+DocumentPath=LED.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -227,7 +227,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document12]
-DocumentPath=Led.SchLib
+DocumentPath=LED.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -278,7 +278,7 @@ GenerateClassCluster=0
 DocumentUniqueId=GESHQROM
 
 [Document15]
-DocumentPath=TranFet.SchLib
+DocumentPath=Transistor.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -295,7 +295,7 @@ GenerateClassCluster=0
 DocumentUniqueId=HCSYCRFN
 
 [Document16]
-DocumentPath=TranFet.PcbLib
+DocumentPath=Transistor.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -465,23 +465,6 @@ GenerateClassCluster=0
 DocumentUniqueId=SDDBUJOI
 
 [Document26]
-DocumentPath=General.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=SXWRPKPI
-
-[Document27]
 DocumentPath=Module.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -498,7 +481,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NVBIXMLA
 
-[Document28]
+[Document27]
 DocumentPath=Module.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -515,7 +498,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MUTOQXJX
 
-[Document29]
+[Document28]
 DocumentPath=Capacitor.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -532,7 +515,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RMNTOIKA
 
-[Document30]
+[Document29]
 DocumentPath=NutNhan.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -549,7 +532,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=YMBQHZWK
 
-[Document31]
+[Document30]
 DocumentPath=Switch.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -566,7 +549,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=POFSKYDB
 
-[Document32]
+[Document31]
 DocumentPath=LinhKien.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -583,7 +566,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JYYIZSDM
 
-[Document33]
+[Document32]
 DocumentPath=CuonCam.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
