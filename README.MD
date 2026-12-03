@@ -2,8 +2,8 @@
 
 Thư viện linh kiện miễn phí cho **Altium Designer**, gồm các linh kiện hay dùng ở Việt Nam: điện trở, tụ, IC, header, jumper, module, connector…
 
-- **1548 symbol** (schematic, 19 file `.SchLib`) và **754 footprint** (PCB, 13 file `.PcbLib`) chuẩn hoá đặt tên theo **KLC** (`SOIC-8_3.9x4.9mm_P1.27mm`, `R_0805_2012Metric`, `PinHeader_1x04_P2.54mm_Vertical`…)
-- **90% footprint có mô hình 3D** (678/754)
+- **1624 symbol** (schematic, 19 file `.SchLib`) và **757 footprint** (PCB, 13 file `.PcbLib`) chuẩn hoá đặt tên theo **KLC** (`SOIC-8_3.9x4.9mm_P1.27mm`, `R_0805_2012Metric`, `PinHeader_1x04_P2.54mm_Vertical`…)
+- **90% footprint có mô hình 3D** (678/757)
 - Tách rõ nhóm thư viện tiếng Anh (`Resistor`, `Capacitor`, `Inductor`, `Component`, `Switch`, `IC`…) và nhóm thư viện đặt tên tiếng Việt không dấu theo giá trị cụ thể (`DienTro`, `TuDien`, `CuonCam`, `LinhKien`, `NutNhan`) để dễ tìm, ví dụ `Tu tantalum 47nF 50V 20% DIP5.08`
 
 ## Tải về
@@ -34,17 +34,17 @@ File thư viện đã đóng gói sẵn (`.IntLib`, khoảng 106 MB) nằm ở m
 | IC | 307 | 179 | IC nguồn, vi điều khiển, IC giao tiếp, audio codec, cảm biến… |
 | PinHeader | 82 | 81 | Hàng rào chân đực / cái 2.54mm, 1 và 2 hàng, thẳng / cong (Pin Header & Pin Socket) |
 | Connector | 74 | 118 | Connector FPC, audio, quang học (TOSLINK), USB Type-C, MX3.0, terminal block |
-| LED | 52 | 54 | LED đơn, LED 2 màu, LED 7 đoạn |
+| LED | 58 | 56 | LED đơn (0603–3528, 3mm, 5mm), LED 2 màu, RGB, LED 7 đoạn |
+| Component | 42 | 81 | Thạch anh, cầu chì / đế cầu chì, đế pin, còi, quang trở, relay, anten, USB, thẻ nhớ |
+| Inductor | 34 | 24 | Cuộn cảm SMD / cắm, ferrite bead, cuộn lọc nhiễu chung (common-mode choke) |
 | Diode | 28 | 31 | Diode chỉnh lưu, Schottky, zener, diode cầu, TVS |
-| Component | 26 | 81 | Relay, anten, cầu chì, USB, thẻ nhớ; footprint nút nhấn, công tắc, thạch anh |
+| Capacitor | 27 | 72 | Tụ không phân cực (0201–1812, gốm cắm, xoay) và tụ phân cực (nhôm SMD B–H, hoá cắm, tantalum A–D) |
 | Header | 26 | 38 | Header 2.54 / 3.96 (JST XH, VH, header có rãnh) |
-| Inductor | 25 | 23 | Cuộn cảm SMD / cắm, ferrite |
+| Switch | 26 | — | Nút nhấn SMD & cắm (6x6, 12x12), công tắc, DIP switch 1–8 bit, keypad 3x4 / 4x4 (footprint ở `Component.PcbLib`) |
 | Module | 24 | 27 | LCD, OLED, Arduino, ESP32 / ESP8266, Bluepill, module nguồn, RF / Bluetooth |
-| Switch | 24 | — | Nút nhấn SMD/DIP, công tắc, DIP switch 1–8 bit, keypad 3x4 / 4x4 (footprint ở `Component.PcbLib`) |
-| Transistor | 16 | 7 | Transistor, MOSFET, triac |
+| Resistor | 24 | 32 | Điện trở SMD (0201–2512), trở cắm 1/4W–10W, trở băng, biến trở / chiết áp, NTC |
+| Transistor | 21 | 7 | BJT (NPN/PNP), MOSFET (SOT-23 `2N7002/AO3400/AO3401`, TO-252/263/220), triac |
 | Terminal | 11 | 11 | USB, khe SIM, jack audio, kẹp loa |
-| Capacitor | 7 | 72 | Tụ dán chung theo kích thước (0201–1812) và footprint tụ các loại |
-| Resistor | 6 | 32 | Điện trở dán chung theo kích thước (0201–2512) và footprint trở các loại |
 
 ### Thư viện tiếng Việt (dùng chung footprint ở các file `.PcbLib` trên)
 
@@ -75,6 +75,6 @@ Gặp lỗi hoặc muốn góp ý linh kiện mới: mở [Issue](https://github
 
 ## English
 
-A free **Altium Designer** component library: 1548 schematic symbols (19 `.SchLib` files) and 754 PCB footprints (13 `.PcbLib` files, KLC naming convention, 90% with 3D models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `PinHeader`, `Connector`, `Resistor`, `Capacitor`, `Switch`, `Transistor`, `LED`, etc.) use English names and descriptions, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
+A free **Altium Designer** component library: 1624 schematic symbols (19 `.SchLib` files) and 757 PCB footprints (13 `.PcbLib` files, KLC naming convention, 90% with 3D models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `PinHeader`, `Connector`, `Resistor`, `Capacitor`, `Switch`, `Transistor`, `LED`, etc.) provide a complete standalone English component set, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
 
 **Install:** download [`Altium_Lib_by_KhueNguyenCreator.IntLib`](https://github.com/khuenguyencreator/Altium-Libraly/releases/latest/download/Altium_Lib_by_KhueNguyenCreator.IntLib) from Releases, then in Altium open **Components panel → ≡ → File-based Libraries Preferences → Installed → Install…** and select the file.
