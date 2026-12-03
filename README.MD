@@ -2,9 +2,9 @@
 
 Thư viện linh kiện miễn phí cho **Altium Designer**, gồm các linh kiện hay dùng ở Việt Nam: điện trở, tụ, IC, header, jumper, module, connector…
 
-- **1503 symbol** (schematic) và **731 footprint** (PCB) chia trong 14 thư viện
-- **91% footprint có mô hình 3D**
-- Điện trở, tụ điện, header… đặt tên tiếng Việt không dấu cho dễ tìm, ví dụ `Tu tantalum 47nF 50V 20% DIP5.08`, `Header 10P 2.54 Duc Thang`
+- **1548 symbol** (schematic, 19 file `.SchLib`) và **773 footprint** (PCB, 14 file `.PcbLib`)
+- **90% footprint có mô hình 3D** (697/773)
+- Tách rõ nhóm thư viện tiếng Anh (`Resistor`, `Capacitor`, `Inductor`, `Component`, `Switch`, `IC`…) và nhóm thư viện đặt tên tiếng Việt không dấu theo giá trị cụ thể (`DienTro`, `TuDien`, `CuonCam`, `LinhKien`, `NutNhan`) để dễ tìm, ví dụ `Tu tantalum 47nF 50V 20% DIP5.08`
 
 ## Tải về
 
@@ -27,22 +27,35 @@ File thư viện đã đóng gói sẵn (`.IntLib`, khoảng 106 MB) nằm ở m
 
 ## Danh sách thư viện
 
+### Thư viện tiếng Anh
+
 | Thư viện | Symbol | Footprint | Nội dung |
 |---|---:|---:|---|
-| Resistor | 575 | 29 | Điện trở dán / cắm, trở băng, biến trở, chiết áp, trở nhiệt, varistor |
-| Capacitor | 228 | 69 | Tụ dán 0402–1206, tụ gốm, tụ hoá, tụ nhôm, tụ tantalum, tụ xoay |
-| IC | 298 | 179 | IC nguồn, vi điều khiển, IC giao tiếp, cảm biến dòng… |
+| IC | 307 | 188 | IC nguồn, vi điều khiển, IC giao tiếp, audio codec, cảm biến… |
 | Jump | 82 | 81 | Jumper / hàng rào 1 và 2 hàng, đực / cái, thẳng / cong |
-| Connector | 67 | 112 | Connector FPC, audio, terminal block |
-| Component | 56 | 58 | Thạch anh, nút nhấn, công tắc, cầu chì, relay, đế pin, anten, USB, thẻ nhớ, còi, mắt thu IR |
+| Connector | 74 | 118 | Connector FPC, audio, quang học (TOSLINK), USB Type-C, MX3.0, terminal block |
 | Led | 52 | 54 | LED đơn, LED 2 màu, LED 7 đoạn |
-| Inductor | 29 | 22 | Cuộn cảm, ferrite |
-| Diode | 27 | 30 | Diode chỉnh lưu, Schottky, zener, diode cầu, TVS |
+| Diode | 28 | 31 | Diode chỉnh lưu, Schottky, zener, diode cầu, TVS |
+| Component | 26 | 81 | Relay, anten, cầu chì, USB, thẻ nhớ; footprint nút nhấn, công tắc, thạch anh |
 | Header | 26 | 38 | Header 2.54 / 3.96 |
-| Module | 22 | 24 | LCD, OLED, Arduino, ESP32 / ESP8266, Bluepill, module nguồn, RF / Bluetooth |
-| TranFet | 15 | 7 | Transistor, MOSFET, triac |
-| General | 15 | 17 | Điện trở / tụ / cuộn cảm dán chung theo kích thước (0201–1210) |
+| Inductor | 25 | 22 | Cuộn cảm, ferrite |
+| Module | 24 | 27 | LCD, OLED, Arduino, ESP32 / ESP8266, Bluepill, module nguồn, RF / Bluetooth |
+| Switch | 24 | — | Nút nhấn SMD/DIP, công tắc, DIP switch 1–8 bit, keypad 3x4 / 4x4 (footprint ở `Component.PcbLib`) |
+| TranFet | 16 | 7 | Transistor, MOSFET, triac |
 | Terminal | 11 | 11 | USB, khe SIM, jack audio, kẹp loa |
+| Capacitor | 7 | 69 | Tụ dán chung theo kích thước (0201–1812) và footprint tụ các loại |
+| Resistor | 6 | 29 | Điện trở dán chung theo kích thước (0201–1206) và footprint trở các loại |
+| General | — | 17 | Footprint điện trở / tụ / cuộn cảm dán chung theo kích thước (0201–1210) |
+
+### Thư viện tiếng Việt (dùng chung footprint ở các file `.PcbLib` trên)
+
+| Thư viện | Symbol | Nội dung |
+|---|---:|---|
+| DienTro | 575 | Điện trở dán / cắm theo giá trị cụ thể, trở băng, biến trở, chiết áp, trở nhiệt, varistor |
+| TuDien | 228 | Tụ dán 0402–1206, tụ gốm, tụ hoá, tụ nhôm, tụ tantalum, tụ xoay theo giá trị cụ thể |
+| LinhKien | 27 | Thạch anh, cầu chì, đế cầu chì, đế pin, pin, anten, còi, khay SIM, mắt thu IR, quang trở, nguồn Hi-Link |
+| CuonCam | 6 | Cuộn cảm đặt tên tiếng Việt |
+| NutNhan | 4 | Nút nhấn đặt tên tiếng Việt |
 
 ## Tự build từ mã nguồn
 
@@ -63,6 +76,6 @@ Gặp lỗi hoặc muốn góp ý linh kiện mới: mở [Issue](https://github
 
 ## English
 
-A free **Altium Designer** component library: 1503 schematic symbols and 731 PCB footprints (91% with 3D models), focused on parts commonly used in Vietnam. Passive parts use Vietnamese names without diacritics (`Tu` = capacitor, `Dien tro` / `Bien tro` = resistor / potentiometer, `Thach anh` = crystal, `Duc` / `Cai` = male / female).
+A free **Altium Designer** component library: 1548 schematic symbols (19 `.SchLib` files) and 773 PCB footprints (14 `.PcbLib` files, 90% with 3D models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `Connector`, `Resistor`, `Capacitor`, `Switch`, etc.) use English names and descriptions, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
 
 **Install:** download [`Altium_Lib_by_KhueNguyenCreator.IntLib`](https://github.com/khuenguyencreator/Altium-Libraly/releases/latest/download/Altium_Lib_by_KhueNguyenCreator.IntLib) from Releases, then in Altium open **Components panel → ≡ → File-based Libraries Preferences → Installed → Install…** and select the file.
