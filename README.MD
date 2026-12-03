@@ -2,9 +2,9 @@
 
 Thư viện linh kiện miễn phí cho **Altium Designer**, gồm các linh kiện hay dùng ở Việt Nam: điện trở, tụ, IC, header, jumper, module, connector…
 
-- **1839 symbol** (schematic, 19 file `.SchLib`) và **841 footprint** (PCB, 13 file `.PcbLib`) chuẩn hoá đặt tên theo **KLC** (`SOIC-8_3.9x4.9mm_P1.27mm`, `R_0805_2012Metric`, `PinHeader_1x04_P2.54mm_Vertical`…)
+- **1841 symbol** (schematic, 19 file `.SchLib`) và **841 footprint** (PCB, 13 file `.PcbLib`) chuẩn hoá đặt tên theo **KLC** (`SOIC-8_3.9x4.9mm_P1.27mm`, `R_0805_2012Metric`, `PinHeader_1x04_P2.54mm_Vertical`…)
 - **100% linh kiện vật lý có mô hình 3D STEP nhúng sẵn** (825/841 footprint — 98% toàn thư viện; 16 footprint còn lại là lỗ vít, điểm đo SMD, cầu hàn, fiducial và anten mạch in)
-- Tách rõ nhóm thư viện tiếng Anh (`Resistor`, `Capacitor`, `Inductor`, `Component`, `Switch`, `IC`…) và nhóm thư viện đặt tên tiếng Việt không dấu theo giá trị cụ thể (`DienTro`, `TuDien`, `CuonCam`, `LinhKien`, `NutNhan`) để dễ tìm, ví dụ `Tu tantalum 47nF 50V 20% DIP5.08`
+- **Hỗ trợ tra cứu song ngữ 3 chiều trên cả 19 thư viện:** tìm kiếm trong bảng *Components* của Altium bằng **tiếng Anh** (`fuse`, `varistor`, `can`), **tiếng Việt có dấu** (`cầu chì`, `chống sét`) hoặc **tiếng Việt không dấu khi tắt Unikey** (`cau chi`, `chong set`, `lo vit`, `Chiet Ap Don 10K`, `Tu Tantalum 47nF 50V 20% DIP5.08`) đều lọc ra ngay lập tức
 
 ## Tải về
 
@@ -50,11 +50,11 @@ File thư viện đã đóng gói sẵn (`.IntLib`, khoảng 106 MB) nằm ở m
 
 | Thư viện | Symbol | Nội dung |
 |---|---:|---|
-| DienTro | 575 | Điện trở dán / cắm theo giá trị cụ thể, trở băng, biến trở, chiết áp, trở nhiệt, varistor |
+| DienTro | 575 | Điện trở dán / cắm theo giá trị cụ thể, trở băng, biến trở tinh chỉnh, chiết áp đơn / đôi, trở nhiệt NTC |
 | TuDien | 228 | Tụ dán 0402–1206, tụ gốm, tụ hoá, tụ nhôm, tụ tantalum, tụ xoay theo giá trị cụ thể |
-| LinhKien | 27 | Thạch anh, cầu chì, đế cầu chì, đế pin, pin, anten, còi, khay SIM, mắt thu IR, quang trở, nguồn Hi-Link |
-| CuonCam | 6 | Cuộn cảm đặt tên tiếng Việt |
-| NutNhan | 4 | Nút nhấn đặt tên tiếng Việt |
+| LinhKien | 29 | Thạch anh (2P, 3P, 4P 2520/3225/5032), cầu chì, đế cầu chì 5x20, đế pin, pin, anten, còi, khay SIM, mắt thu IR, quang trở, nguồn Hi-Link |
+| CuonCam | 6 | Cuộn cảm dán / cắm và cuộn lọc nhiễu chung UU9.8 đặt tên tiếng Việt |
+| NutNhan | 4 | Nút nhấn dán (3x6, 6x6) và cắm (6x6, 12x12) đặt tên tiếng Việt |
 
 ## Tự build từ mã nguồn
 
@@ -75,6 +75,6 @@ Gặp lỗi hoặc muốn góp ý linh kiện mới: mở [Issue](https://github
 
 ## English
 
-A free **Altium Designer** component library: 1839 schematic symbols (19 `.SchLib` files) and 841 PCB footprints (13 `.PcbLib` files, KLC naming convention, 98% / 100% of physical packages with embedded 3D STEP models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `Connector`, `PinHeader`, `LED`, `Component`, `Diode`, `Capacitor`, `Inductor`, `Resistor`, `Transistor`, `Module`, `Switch`, `Header`, `Terminal`) provide a complete standalone English component set, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
+A free **Altium Designer** component library: 1841 schematic symbols (19 `.SchLib` files with bilingual EN/VI search descriptions) and 841 PCB footprints (13 `.PcbLib` files, KLC naming convention, 98% / 100% of physical packages with embedded 3D STEP models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `Connector`, `PinHeader`, `LED`, `Component`, `Diode`, `Capacitor`, `Inductor`, `Resistor`, `Transistor`, `Module`, `Switch`, `Header`, `Terminal`) provide a complete standalone English component set, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
 
 **Install:** download [`Altium_Lib_by_KhueNguyenCreator.IntLib`](https://github.com/khuenguyencreator/Altium-Libraly/releases/latest/download/Altium_Lib_by_KhueNguyenCreator.IntLib) from Releases, then in Altium open **Components panel → ≡ → File-based Libraries Preferences → Installed → Install…** and select the file.
