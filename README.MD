@@ -2,7 +2,7 @@
 
 Thư viện linh kiện miễn phí cho **Altium Designer**, gồm các linh kiện hay dùng ở Việt Nam: điện trở, tụ, IC, header, jumper, module, connector…
 
-- **1548 symbol** (schematic, 19 file `.SchLib`) và **764 footprint** (PCB, 14 file `.PcbLib`)
+- **1548 symbol** (schematic, 19 file `.SchLib`) và **764 footprint** (PCB, 14 file `.PcbLib`) chuẩn hoá đặt tên theo **KLC** (`SOIC-8_3.9x4.9mm_P1.27mm`, `R_0805_2012Metric`, `PinHeader_1x04_P2.54mm_Vertical`…)
 - **90% footprint có mô hình 3D** (688/764)
 - Tách rõ nhóm thư viện tiếng Anh (`Resistor`, `Capacitor`, `Inductor`, `Component`, `Switch`, `IC`…) và nhóm thư viện đặt tên tiếng Việt không dấu theo giá trị cụ thể (`DienTro`, `TuDien`, `CuonCam`, `LinhKien`, `NutNhan`) để dễ tìm, ví dụ `Tu tantalum 47nF 50V 20% DIP5.08`
 
@@ -76,6 +76,6 @@ Gặp lỗi hoặc muốn góp ý linh kiện mới: mở [Issue](https://github
 
 ## English
 
-A free **Altium Designer** component library: 1548 schematic symbols (19 `.SchLib` files) and 764 PCB footprints (14 `.PcbLib` files, 90% with 3D models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `Connector`, `Resistor`, `Capacitor`, `Switch`, etc.) use English names and descriptions, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
+A free **Altium Designer** component library: 1548 schematic symbols (19 `.SchLib` files) and 764 PCB footprints (14 `.PcbLib` files, KLC naming convention, 90% with 3D models), focused on parts commonly used in Vietnam. English-named libraries (`IC`, `Connector`, `Resistor`, `Capacitor`, `Switch`, etc.) use English names and descriptions, while value-specific Vietnamese-named parts are separated into `DienTro`, `TuDien`, `CuonCam`, `LinhKien`, and `NutNhan`.
 
 **Install:** download [`Altium_Lib_by_KhueNguyenCreator.IntLib`](https://github.com/khuenguyencreator/Altium-Libraly/releases/latest/download/Altium_Lib_by_KhueNguyenCreator.IntLib) from Releases, then in Altium open **Components panel → ≡ → File-based Libraries Preferences → Installed → Install…** and select the file.
