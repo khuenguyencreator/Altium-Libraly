@@ -8,7 +8,7 @@ Thư viện linh kiện miễn phí cho **Altium Designer**, gồm các linh ki�
 
 ## Tải về
 
-File thư viện đã đóng gói sẵn (`.IntLib`, khoảng 106 MB) nằm ở mục **Releases**:
+File thư viện đã đóng gói sẵn (`.IntLib`, khoảng 116 MB) nằm ở mục **Releases**:
 
 **[⬇ Tải Altium_Lib_by_KhueNguyenCreator.IntLib](https://github.com/khuenguyencreator/Altium-Libraly/releases/latest/download/Altium_Lib_by_KhueNguyenCreator.IntLib)** · [Xem tất cả phiên bản](https://github.com/khuenguyencreator/Altium-Libraly/releases)
 
